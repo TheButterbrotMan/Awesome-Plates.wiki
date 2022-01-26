@@ -13,12 +13,12 @@ The following new items are added:
 * Netherite Plates
 
 ## Hammers
-* Wooden Hammer
-* Stone Hammer
-* Iron Hammer
-* Golden Hammer
-* Diamond Hammer
-* Netherite Hammer
+* Wooden Hammers
+* Stone Hammers
+* Iron Hammers
+* Golden Hammers
+* Diamond Hammers
+* Netherite Hammers
 
 
 
