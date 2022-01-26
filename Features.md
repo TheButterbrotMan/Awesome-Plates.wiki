@@ -20,5 +20,4 @@ The following new items are added:
 * Diamond Hammers
 * Netherite Hammers
 
-
-
+The hammers are needed to make the plates that fill the empty space between ingot to armor.
