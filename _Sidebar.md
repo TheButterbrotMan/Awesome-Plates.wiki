@@ -3,3 +3,4 @@
 * [Features](https://github.com/TheButterbrotMan/Awesome-Plates/wiki/Features)
 * [Compatibilities](https://github.com/TheButterbrotMan/Awesome-Plates/wiki/Compatibilities)
 # Recipes
+* [Vanilla](https://github.com/TheButterbrotMan/Awesome-Plates/wiki/Vanilla)
