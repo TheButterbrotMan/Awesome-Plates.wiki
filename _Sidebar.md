@@ -1,3 +1,3 @@
 # Home
-[What is Awesome Plates?](https://github.com/TheButterbrotMan/Awesome-Plates/wiki/What-is-Awesome-Plates%3F)
-[Features](https://github.com/TheButterbrotMan/Awesome-Plates/wiki/Features)
+* [What is Awesome Plates?](https://github.com/TheButterbrotMan/Awesome-Plates/wiki/What-is-Awesome-Plates%3F)
+* [Features](https://github.com/TheButterbrotMan/Awesome-Plates/wiki/Features)
