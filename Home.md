@@ -1,1 +1,1 @@
-Welcome to the Awesome-Plates wiki!
+Welcome to our site! On the right side you will find everything important.
