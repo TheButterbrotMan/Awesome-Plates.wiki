@@ -5,6 +5,7 @@ Awesome Plates adds new recipes and items to make progress in Minecraft more dif
 The mod fits perfectly into the game, has adapted textures and thus enables a vanilla+ experience. 
 
 The following new items are added:
+
 ## Plates
 * Iron Plates
 * Gold Plates
