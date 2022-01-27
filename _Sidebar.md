@@ -4,3 +4,4 @@
 * [Compatibilities](https://github.com/TheButterbrotMan/Awesome-Plates/wiki/Compatibilities)
 # Recipes
 * [Vanilla](https://github.com/TheButterbrotMan/Awesome-Plates/wiki/Vanilla)
+* [Dirtmonds](https://github.com/TheButterbrotMan/Awesome-Plates/wiki/Dirtmonds-(by-dmcpacks))
