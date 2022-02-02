@@ -21,4 +21,4 @@ The following new items are added:
 * Netherite Hammers
 
 
-The hammers are needed to make the plates that fill the empty space between ingot to armor.
+The hammers are needed to make the plates that fill the empty space between ingot to armor. During the production of plates, the hammers also take damage, and thus can not be used indefinitely.
