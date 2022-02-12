@@ -22,3 +22,5 @@ The following new items are added:
 
 
 The hammers are needed to make the plates that fill the empty space between ingot to armor. During the production of plates, the hammers also take damage, and thus can not be used indefinitely.
+
+In addition, the hammers have a 3x3 mining function that is disabled during sneaking.
